@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "status": "Optimization terminated successfully",
+  "iterations": 12,
+  "objective": 0.12137903659488455,
+  "violation": 2.582405078666028e-08,
+  "delta": [
+    1.1356310083125232,
+    0.9751667028445034,
+    -0.14607104427518322
+  ],
+  "nominal_objective_cases": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8
+  ],
+  "constraint_cases": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+  ],
+  "decision_variables": 3
+}
